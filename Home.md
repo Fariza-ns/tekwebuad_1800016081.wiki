@@ -12,6 +12,8 @@ Cara instal NodeJs dan NPM:
 5 instal NodeJs dengan  mengikuti perintah yang ada
 6 Untuk mengetahui apakah  NodeJs dan NPM sudah bisa digunakan, ketikkan perintah node –v dan npm –v di cmd, maka akan muncul nomor versi tersebut 
 Contoh 
+
+
 ![image](https://user-images.githubusercontent.com/62318343/76945154-bbe84a00-6934-11ea-87ef-c5da2718b087.png)
 
 ![image](https://user-images.githubusercontent.com/62318343/76945176-c30f5800-6934-11ea-9518-c29ba1520286.png)
