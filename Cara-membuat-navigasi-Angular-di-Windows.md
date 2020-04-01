@@ -35,6 +35,7 @@
    Ketikkan perintah **import { HomeComponent } from './pages/home/home.component';** bisa disalin 
    dari app.module.ts. Kemudian buka laman utama dan berikan link. Ketikkan perintah seperti pada 
    gambar.
+
 ![image](https://user-images.githubusercontent.com/62318343/78161197-49688580-746f-11ea-94a7-aa8d9a770265.png)
 
 ![image](https://user-images.githubusercontent.com/62318343/78161212-508f9380-746f-11ea-9bfb-42cf071060a2.png)
@@ -42,6 +43,7 @@
 
 8. Ketikkan localhost:4200/home maka akan muncul tulisan yang ada di home.component dan navigasi pada pojok kiri laman web 
    seperti tampilan berikut.
+
 ![image](https://user-images.githubusercontent.com/62318343/78161242-5b4a2880-746f-11ea-8a3c-48e99dc8d77c.png)
 
 ![image](https://user-images.githubusercontent.com/62318343/78161267-64d39080-746f-11ea-8049-a9703ea82754.png)
