@@ -1,4 +1,4 @@
-1. Download CodeIgniter 4 dengan cara manual, melalui …. Lalu pindahkan CI yang sudah diunduh ke dalam htdocs yang berada di xampp. Aktifkan dengan cara mengetik perintah c:\xampp\php\php spark serve. 
+1. Download CodeIgniter 4 (CI) lalu pindahkan CI yang sudah diunduh ke dalam htdocs yang berada di xampp. Aktifkan dengan cara mengetik perintah c:\xampp\php\php spark serve. 
 
 ![image](https://user-images.githubusercontent.com/62318343/87228509-91445600-c356-11ea-9132-a095fd3cbf6d.png)
 
