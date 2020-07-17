@@ -6,11 +6,11 @@ Sebelum membuat tabel di mysql, aktifkan terlebih dahulu xampp dan codeigniter 4
    ⦁Isikan tabel dengan data yang  ada. misalnya seperti data di bawah berikut
 2. Koneksikan ke database
    ⦁Mengkonfigurasi database dan codeIgniter 4, pertama buka folder yang telah dibuat yakni crudci4 di visual studio code kemudian cari file environment (env). ubahlah jenis file dengan memberikan tanda titik (.) diawal menjadi .env agar menjadi sistem untuk diproses. Lalu ganti perintah di bawah, 
-	# database.default.hostname = localhost
-	# database.default.database = ci4
-	# database.default.username = root
-	# database.default.password = root
-	# database.default.DBDriver = MySQLi
+	database.default.hostname = localhost
+	database.default.database = ci4
+	database.default.username = root
+	database.default.password = root
+	database.default.DBDriver = MySQLi
 	menjadi seperti ini,
 	jangan lupa mengubah cli environment = production, menjadi development
 ⦁	Karena kita masih menggunakan metode MVC (Model views Controller) maka  hanya 3 folder yang ini akan dipakai. 
