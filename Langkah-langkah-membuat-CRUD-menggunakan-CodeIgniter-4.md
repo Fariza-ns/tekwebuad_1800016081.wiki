@@ -1,17 +1,18 @@
  CRUD  (Create, read, update, delete) adalah cara yang sangat basic ketika ingin mengetahui suatu framework bahasa pemrograman. Melalui CRUD, kita akan bisa mengembangkannya ke tahap lain. Misalnya join, order by, group by dan lain-lain. Intinya, kita membutuhkan pengetahuan bagaimana suatu framework bekerja melalui contoh manajemen CRUD.
 Sebelum membuat tabel di mysql, aktifkan terlebih dahulu xampp dan codeigniter 4. Ketikkan perintah php spark serve di cmd folder ci 4.
 1. Membuat Tabel di mysql
-   ⦁pertama buatlah tabel di localhost:/myphpAdmin. Pada tugas sebelumnya kita pernah membuat database dengan nama datauser, setelah itu buatlah tabel 
-    yang berisi id, nama, dan password kita beri nama m_data.
-   ⦁Isikan tabel dengan data yang  ada. misalnya seperti data di bawah berikut
+   * pertama buatlah tabel di localhost:/myphpAdmin. Pada tugas sebelumnya kita pernah membuat database dengan nama datauser, setelah itu buatlah tabel 
+     yang berisi id, nama, dan password kita beri nama m_data.
+   * Isikan tabel dengan data yang  ada. misalnya seperti data di bawah berikut
 2. Koneksikan ke database
-   ⦁Mengkonfigurasi database dan codeIgniter 4, pertama buka folder yang telah dibuat yakni crudci4 di visual studio code kemudian cari file environment (env). ubahlah jenis file dengan memberikan tanda titik (.) diawal menjadi .env agar menjadi sistem untuk diproses. Lalu ganti perintah di bawah, 
-	database.default.hostname = localhost
-	database.default.database = ci4
-	database.default.username = root
-	database.default.password = root
-	database.default.DBDriver = MySQLi
+   * Mengkonfigurasi database dan codeIgniter 4, pertama buka folder yang telah dibuat yakni crudci4 di visual studio code kemudian cari file environment (env). Ubahlah jenis file dengan memberikan tanda titik (.) diawal menjadi .env agar menjadi sistem untuk diproses. Lalu ganti perintah di bawah, 
+       -database.default.hostname = localhost
+       -database.default.database = ci4
+       -database.default.username = root
+       -database.default.password = root
+       -database.default.DBDriver = MySQLi
 	menjadi seperti ini,
+
 	jangan lupa mengubah cli environment = production, menjadi development
 ⦁	Karena kita masih menggunakan metode MVC (Model views Controller) maka  hanya 3 folder yang ini akan dipakai. 
 3. Membuat Controller User
